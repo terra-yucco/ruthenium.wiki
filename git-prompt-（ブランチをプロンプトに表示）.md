@@ -22,7 +22,7 @@ curl -o ~/.git-prompt.sh https://github.com/git/git/raw/master/contrib/completio
 chmod a+x ~/.git-prompt.sh
  ```
 
-1. `~/.bash_profile` を編集して次の表を追加して、プロンプトの表示を変更する
+1. `~/.bash_profile` を編集して次の行を追加して、プロンプトの表示を変更する
 
  ```bash
 ## Git
