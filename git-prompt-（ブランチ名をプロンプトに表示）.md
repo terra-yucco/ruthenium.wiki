@@ -13,13 +13,13 @@ vagrant@enpit:~/ruthenium (add_menu_images=) $
 1. `git-prompt.sh` をダウンロードして `.git-prompt.sh` というファイル名でホームディレクトリに保存する
 
  ```bash
-curl -o ~/.git-prompt.sh https://github.com/git/git/raw/master/contrib/completion/git-prompt.sh
+$ curl -o ~/.git-prompt.sh https://github.com/git/git/raw/master/contrib/completion/git-prompt.sh
  ```
 
 1. `.git-prompt.sh` に実行権限をつける
 
  ```bash
-chmod a+x ~/.git-prompt.sh
+$ chmod a+x ~/.git-prompt.sh
  ```
 
 1. `~/.bash_profile` を編集して次の行を追加して、プロンプトの表示を変更する
