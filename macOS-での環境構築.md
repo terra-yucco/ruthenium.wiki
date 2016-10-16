@@ -12,7 +12,7 @@
 1. `rbenv` で、特定のバージョン（2.2.5）の `ruby` をインストールする
 
 ### PostgreSQL
-`.travis.yml` に書いてある PostgreSQL のバージョンが 9.3 だから、9.3 を指定してみたけど、Vagrant のローカル環境は 9.4.8 で、Heroku は 9.5.4 なので、あまり意味ない気がしてきました。
+> `.travis.yml` に書いてある PostgreSQL のバージョンが 9.3 だから、9.3 を指定してみたけど、Vagrant のローカル環境は 9.4.8 で、Heroku は 9.5.4 なので、あまり意味ない気がしてきました。
 
 1. [ここ](http://kkkw.hatenablog.jp/entry/mac/homebrew-install-specify-version) を参考にして、Homebrew でバージョンを指定してパッケージを入れられるようにする
 
