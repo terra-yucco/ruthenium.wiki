@@ -44,3 +44,6 @@ $ git config --global core.editor 'nano'
  ```bash
 $ git config --global core.editor 'vi'
  ```
+
+## Link
+* [Git Tips - RakuTabi](https://github.com/tnumata3632/RakuTabi/wiki/Git-Tips)
