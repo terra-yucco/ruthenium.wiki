@@ -14,6 +14,7 @@
 * サルでもわかるGit入門 http://www.backlog.jp/git-guide/
 
 ## API関連
-* 楽天API仕様　https://webservice.rakuten.co.jp/document/
-* 楽天レシピ　http://recipe.rakuten.co.jp/
-
+* 楽天API https://webservice.rakuten.co.jp/document/
+  * 楽天レシピカテゴリ一覧API https://webservice.rakuten.co.jp/api/recipecategorylist/
+  * 楽天レシピカテゴリ別ランキングAPI https://webservice.rakuten.co.jp/api/recipecategoryranking/
+* 楽天レシピ http://recipe.rakuten.co.jp/
