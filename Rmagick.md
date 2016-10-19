@@ -16,7 +16,7 @@ $ sudo apt-get install imagemagick
  ```bash
 $ mogrify -resize 96×96 [0-9]*.png
  ```
- * 対象: ファイル名が数字のみ: 例) `10.png`
+ * 対象: ファイル名が数字のみ: `10.png`
  * 変更内容: 縦横比を維持して 96×96 以下のサイズに変更
 
 1. 画像の余白埋め（例）
@@ -24,7 +24,7 @@ $ mogrify -resize 96×96 [0-9]*.png
  ```bash
 $ mogrify -background none -gravity center -extent 96×96 [0-9]*.png
  ```
- * 対象: ファイル名が数字のみ: 例) `10.png`
+ * 対象: ファイル名が数字のみ: `10.png`
  * 変更内容: `96×96` のサイズになるように中央揃えで余白埋め
 
 ## 参考
