@@ -17,4 +17,5 @@
 * 楽天API https://webservice.rakuten.co.jp/document/
   * 楽天レシピカテゴリ一覧API https://webservice.rakuten.co.jp/api/recipecategorylist/
   * 楽天レシピカテゴリ別ランキングAPI https://webservice.rakuten.co.jp/api/recipecategoryranking/
+* 楽天API Ruby SDK https://github.com/rakuten-ws/rws-ruby-sdk
 * 楽天レシピ http://recipe.rakuten.co.jp/
