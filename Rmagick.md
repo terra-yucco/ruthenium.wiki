@@ -26,3 +26,8 @@ $ mogrify -background none -gravity center -extent 96×96 [0-9]*.png
  ```
  * 対象: `10.png` のような数字のみのファイル
  * 変更内容: `96×96` のサイズになるように中央揃えで余白埋め
+
+## 参考
+* http://t4traw.github.io/ruby/20160315ruby.html
+* http://imagemagick.rulez.jp/archives/93
+* http://imagemagick.rulez.jp/archives/550
