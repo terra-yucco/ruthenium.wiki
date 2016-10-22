@@ -4,7 +4,7 @@
 
 ## ポイント
 * 必要なソフトウェアは全て Homebrew でインストール可能
-* バージョンを合わせるのが重要
+* Ruby のバージョンを合わせるのが重要
 
 ## 手順
 ### Ruby
@@ -32,4 +32,27 @@ $ brew services stop postgresql
  * 状態確認
  ```bash
 $ brew services list
+ ```
+
+### Git
+#### 最新のインストール
+1. `Homebrew` でインストールする
+
+#### 自動補完・ブランチ表示の設定
+1. [ここ](http://qiita.com/varmil/items/9b0aeafa85975474e9b6)を参考にして、git-completion と git-prompt を有効にするために、`~/.bash_profile` を編集して次の行を追加する
+
+ ```bash
+## Git
+# Read script
+source /usr/local/etc/bash_completion.d/git-completion.bash
+source /usr/local/etc/bash_completion.d/git-prompt.sh
+
+# Show information to prompt
+GIT_PS1_SHOWDIRTYSTATE=1
+GIT_PS1_SHOWUPSTREAM=1
+GIT_PS1_SHOWUNTRACKEDFILES=
+GIT_PS1_SHOWSTASHSTATE=1
+
+# Terminal
+export PS1='\h:\W \u\[\033[1;30m\]$(__git_ps1)\[\033[0m\] \$ '
  ```
