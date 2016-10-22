@@ -56,3 +56,7 @@ GIT_PS1_SHOWSTASHSTATE=1
 # Terminal
 export PS1='\h:\W \u\[\033[1;30m\]$(__git_ps1)\[\033[0m\] \$ '
  ```
+
+### Heroku
+* 以下から、インストーラをダウンロードしてインストール
+ * https://devcenter.heroku.com/articles/heroku-command-line#download-and-install
