@@ -6,6 +6,9 @@
 * RubyonRailsチュートリアル http://railstutorial.jp/
 * erb https://docs.ruby-lang.org/ja/latest/class/ERB.html
 
+##js
+*chart.jsを導入　http://www.chartjs.org/
+*rails用にchart.jsをインストールする方法 https://github.com/coderbydesign/chart-js-rails
 ## CSS関係
 * twitter bootstrap http://getbootstrap.com/2.3.2/
 * sass http://sass-lang.com/guide
