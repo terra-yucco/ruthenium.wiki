@@ -14,7 +14,7 @@
 ### PostgreSQL
 > `.travis.yml` に書いてある PostgreSQL のバージョンが 9.3 で、Vagrant のローカル環境は 9.4.8 で、Heroku は 9.5.4 なので、バージョンを合わせるのはやめました
 
-1. PostgreSQL 9.3 をインストールする
+1. PostgreSQL をインストールする
 
  ```bash
 $ brew install postgresql
