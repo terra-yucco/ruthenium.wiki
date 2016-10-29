@@ -7,9 +7,14 @@
 * erb https://docs.ruby-lang.org/ja/latest/class/ERB.html
 
 ##js
+
 *　chart.jsを導入　http://www.chartjs.org/
+
 *　rails用にchart.jsをインストールする方法 https://github.com/coderbydesign/chart-js-rails
+
 * jqueryの導入　http://qiita.com/satton_maroyaka/items/ab3c58bb1526d0fca08b
+
+*chart.js　積み上げる方法 http://yawatosho.hateblo.jp/entry/2016/09/12/223407
 ## CSS関係
 * twitter bootstrap http://getbootstrap.com/2.3.2/
 * sass http://sass-lang.com/guide
