@@ -21,12 +21,14 @@
 
 ## Git関連
 * サルでもわかるGit入門 http://www.backlog.jp/git-guide/
-* Git内部構造
+
+### Git内部構造
  * Git の仕組み
   * http://koseki.hatenablog.com/entry/2014/04/22/inside-git-1
   * http://koseki.hatenablog.com/entry/2014/06/11/inside-git-2
  * 実践 Git - 低レベルに知る Git http://www.slideshare.net/youhei/git-12695573#
  * GitHub トレーニングチームから学ぶ Git の内部構造 http://ton-up.net/technote/2013/11/17/study-git-internals/
+
 ## API関連
 * 楽天API https://webservice.rakuten.co.jp/document/
   * 楽天レシピカテゴリ一覧API https://webservice.rakuten.co.jp/api/recipecategorylist/
