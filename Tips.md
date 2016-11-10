@@ -12,7 +12,20 @@ $ git remote prune origin
 ```
 
 ### 参考
-* [削除されたremoteブランチがローカルのRepoに残っていて、それを削除する方法](http://qiita.com/kony/items/f0fb18b04bd5337132e3#)
+* [削除されたremoteブランチがローカルのRepoに残っていて、それを削除する方法](http://qiita.com/kony/items/f0fb18b04bd5337132e3)
+
+## マージ済みのローカルブランチを一括削除
+### ユースケース
+* ローカル環境で、マージ済みのブランチが残ってて邪魔
+
+### 手順
+* 以下コマンドを実行することで、マージ済みのブランチを一括削除できる（`master` と `develop` は除く）
+```bash
+$ git branch --merged | grep -vE '^\*|master$|develop$' | xargs -I % git branch -d %
+```
+
+### 参考
+* [Git でマージ済みのブランチを一括削除する](http://qiita.com/kyanny/items/10a57a4f1d2806e3a3b8)
 
 ## ブランチのコードを Heroku で動かす
 ### ユースケース
