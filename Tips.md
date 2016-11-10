@@ -19,7 +19,7 @@ $ git remote prune origin
 * ローカル環境で、マージ済みのブランチが残ってて邪魔
 
 ### 手順
-* 以下コマンドを実行することで、マージ済みのブランチを一括削除できる（`master` と `develop` は除く）
+* 以下コマンドを実行することで、`master`と`develop`を除くマージ済みのブランチを一括削除できる
 ```bash
 $ git branch --merged | grep -vE '^\*|master$|develop$' | xargs -I % git branch -d %
 ```
