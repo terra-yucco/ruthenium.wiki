@@ -58,5 +58,12 @@ $ git config --global core.editor 'nano'
 $ git config --global core.editor 'vi'
  ```
 
+## Heroku のログ確認
+### 手順
+
+```bash
+$ heroku logs --app puzzveg
+```
+
 ## Link
 * [Git Tips - RakuTabi](https://github.com/tnumata3632/RakuTabi/wiki/Git-Tips)
